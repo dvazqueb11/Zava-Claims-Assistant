@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "317s5jkg30": {
+      "type": "http",
+      "url": "https://317s5jkg-3001.usw2.devtunnels.ms/mcp/messages"
+    }
+  }
+}

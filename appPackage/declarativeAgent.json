@@ -1,0 +1,34 @@
+{
+    "version": "v1.6",
+    "name": "Zava Claims",
+    "description": "An intelligent insurance claims management assistant that leverages MCP server integration to streamline inspection workflows, analyze damage patterns, coordinate contractor services, and generate comprehensive operational reports for efficient claims processing",
+    "instructions": "$[file('instruction.txt')]",
+    "conversation_starters": [
+        {
+            "title": "Find Inspections by Claim Number",
+            "text": "Find all inspections for claim number CN202504991"
+        },
+        {
+            "title": "Create Inspection & Find Contractors",
+            "text": "Create an urgent inspection for claim CN202504990 and recommend water damage contractors"
+        },
+        {
+            "title": "Analyze Claims Trends",
+            "text": "Show me all high-priority claims and their inspection status"
+        },
+        {
+            "title": "Find Emergency Contractors",
+            "text": "Find preferred contractors specializing in storm damage for immediate deployment"
+        },
+        {
+            "title": "Claims Operation Summary",
+            "text": "Generate a summary of all pending inspections and contractor assignments"
+        }
+    ],
+  "actions": [
+        {
+            "id": "action_1",
+            "file": "ai-plugin.json"
+        }
+    ]
+}
